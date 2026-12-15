@@ -1,0 +1,8 @@
+{
+  "name": "ProMax 18",
+  "description": "Installable cross-platform ProMax 18 mobile studio with Pro Fusion Camera optics, Dynamic Island live hub, Action Button shortcuts, and real device hardware controls.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
